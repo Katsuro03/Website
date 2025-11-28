@@ -1,0 +1,337 @@
+@charset "UTF-8";
+/* 🎨 PALETA PASTEL */
+:root {
+    --pastel-rosa: #FFD6E8;
+    --pastel-lila: #D9C2FF;
+    --pastel-azul: #C7EEFF;
+    --pastel-amarillo: #FFF3B0;
+    --pastel-verde: #D4F8E8;
+
+    --texto-morado: #6B4C9A;
+    --texto-rosado: #B7678B;
+}
+
+/* Fondo general suave pastel */
+body {
+    background: linear-gradient(135deg, var(--pastel-rosa), var(--pastel-azul));
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* Tarjetas suaves */
+.section-card,
+.aside-card,
+footer,
+.hero,
+.card-pastel {
+    background: #ffffffcc; /* blanco semi-transparente pastel */
+    border-radius: 22px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 8px 16px rgba(180, 150, 200, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* HEADER / HERO */
+.hero {
+    padding: 60px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--texto-morado);
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #8a68c1;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+/* CARD PRINCIPAL PARA MENÚ */
+.card-pastel {
+    background: #ffffffcc;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 10px 20px rgba(150, 120, 200, 0.2);
+    backdrop-filter: blur(6px);
+    margin-top: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TÍTULOS */
+h1 {
+    color: var(--texto-morado);
+    font-weight: 800;
+}
+
+h2, h3, h4 {
+    color: var(--texto-morado) !important;
+    font-weight: 700;
+}
+
+h5 {
+    color: var(--texto-rosado);
+    font-weight: 600;
+}
+
+/* MENÚ DINÁMICO */
+.menu-box {
+    padding: 20px;
+    border-radius: 18px;
+    background: var(--pastel-lila);
+    color: white;
+    font-size: 1.1rem;
+    box-shadow: 0 6px 12px rgba(120, 80, 160, 0.25);
+    margin-bottom: 20px;
+}
+
+/* LINKS DEL MENÚ */
+.menu-box a {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--texto-morado);
+    background: #ffffffaa;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 2px solid var(--pastel-azul);
+    transition: all 0.3s ease;
+}
+
+.menu-box a:hover {
+    background: var(--pastel-azul);
+    color: #4c2c6f;
+    transform: translateX(5px);
+}
+
+/* MENÚ NAVEGACIÓN */
+nav.text-center {
+    text-align: center !important;
+}
+
+nav a {
+    background: var(--pastel-amarillo);
+    border-radius: 12px;
+    padding: 10px 25px;
+    font-weight: bold;
+    border: 2px solid #E8D280;
+    text-decoration: none;
+    color: var(--texto-morado);
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #ffe89c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* BOTÓN CERRAR SESIÓN */
+.btn-pastel {
+    background: var(--pastel-rosa);
+    color: var(--texto-morado);
+    border-radius: 14px;
+    padding: 12px 28px;
+    font-weight: bold;
+    border: 2px solid var(--pastel-lila);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.btn-pastel:hover {
+    background: #ffbedc;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Botones Bootstrap personalizados */
+.btn-primary {
+    background: var(--pastel-lila);
+    border-color: var(--pastel-lila);
+    color: var(--texto-morado);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #c5a8ff;
+    border-color: #c5a8ff;
+    color: var(--texto-morado);
+}
+
+/* Cards principales */
+.section-card {
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.aside-card {
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.aside-card h5 {
+    color: var(--texto-morado);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.aside-card img {
+    width: 180px;
+    border-radius: 15px;
+    border: 4px solid var(--pastel-lila);
+    transition: transform 0.3s ease;
+}
+
+.aside-card img:hover {
+    transform: scale(1.05);
+}
+
+.aside-card p {
+    color: var(--texto-rosado);
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+/* Carrusel mejorado con borde pastel */
+.carousel-inner {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.carousel-inner img {
+    border-radius: 20px;
+    border: 5px solid var(--pastel-lila);
+    object-fit: cover;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0 15px;
+}
+
+/* Títulos y textos */
+.section-card p {
+    color: var(--texto-rosado);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+footer ul {
+    margin-bottom: 15px;
+}
+
+footer ul li a {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--texto-rosado);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer ul li a:hover {
+    color: var(--texto-morado);
+}
+
+footer p {
+    color: var(--texto-morado);
+    margin: 0;
+    font-weight: 500;
+}
+
+/* ALERTAS Y MENSAJES */
+.alert-pastel {
+    background: var(--pastel-verde);
+    border: 2px solid var(--pastel-azul);
+    color: var(--texto-morado);
+    border-radius: 15px;
+    padding: 15px 20px;
+}
+
+/* FORMULARIOS */
+.form-control {
+    border-radius: 12px;
+    border: 2px solid var(--pastel-lila);
+    padding: 10px 15px;
+}
+
+.form-control:focus {
+    border-color: var(--pastel-azul);
+    box-shadow: 0 0 0 0.2rem rgba(199, 238, 255, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+    
+    .section-card,
+    .aside-card {
+        padding: 20px;
+    }
+    
+    .card-pastel {
+        padding: 25px;
+        margin: 20px 15px;
+    }
+    
+    footer ul {
+        flex-direction: column;
+        gap: 10px !important;
+    }
+    
+    .menu-box {
+        padding: 15px;
+    }
+    
+    .menu-box a {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-pastel {
+        padding: 20px 15px;
+        margin: 15px 10px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    h5 {
+        font-size: 1rem;
+    }
+}
